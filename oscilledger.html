@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Oscilledger: Accelerating Bitcoin with Classic Consensus | Andrew Leonard</title>
+  <meta name="description" content="How Oscilledger alternates proof-of-work with committee consensus. Read the SSS 2026 manuscript, explore the two phases and export the BibTeX citation.">
+  <meta name="author" content="Andrew Leonard">
+  <meta name="theme-color" content="#fbfcff">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Oscilledger: Accelerating Bitcoin with Classic Consensus | Andrew Leonard">
+  <meta property="og:description" content="How Oscilledger alternates proof-of-work with committee consensus. Read the SSS 2026 manuscript, explore the two phases and export the BibTeX citation.">
+  <meta property="og:image" content="assets/images/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Andrew Leonard, computer science at Kent State University, with a network of connected peers.">
+  <meta name="citation_title" content="Oscilledger: Accelerating Bitcoin with Classic Consensus">
+  <meta name="citation_author" content="Andrew Leonard">
+  <meta name="citation_author" content="Joseph Oglio">
+  <meta name="citation_author" content="Mikhail Nesterenko">
+  <meta name="citation_author" content="Gokarna Sharma">
+  <meta name="citation_conference_title" content="28th International Symposium on Stabilization, Safety, and Security of Distributed Systems">
+  <meta name="citation_publication_date" content="2026">
+  <link rel="alternate" type="application/x-bibtex" href="files/oscilledger.bib" title="Oscilledger BibTeX">
+  <link rel="icon" href="assets/images/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Fraunces_400Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/DMSans_400Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <script>
+    document.documentElement.classList.add('js');
+    try { if (localStorage.getItem('al-theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (err) {}
+  </script>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script defer src="assets/js/site.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "name": "Oscilledger: Accelerating Bitcoin with Classic Consensus",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Andrew Leonard"
+      },
+      {
+        "@type": "Person",
+        "name": "Joseph Oglio"
+      },
+      {
+        "@type": "Person",
+        "name": "Mikhail Nesterenko"
+      },
+      {
+        "@type": "Person",
+        "name": "Gokarna Sharma"
+      }
+    ],
+    "datePublished": "2026",
+    "isPartOf": {
+      "@type": "PublicationVolume",
+      "name": "28th International Symposium on Stabilization, Safety, and Security of Distributed Systems"
+    },
+    "abstract": "We present Oscilledger, a permissionless blockchain distributed ledger algorithm that oscillates between two complementary consensus phases: competitive Nakamoto consensus and cooperative Lamport-style Byzantine fault–tolerant consensus. The competitive phase of Oscilledger provides open membership and Sybil resistance and greater Byzantine tolerance by utilizing proof-of-work, while the cooperative phase assembles an ad-hoc committee and runs a PBFT-like algorithm to sequence a burst of transactions. The security of the competitive phase is traded for the speed of transaction processing of the cooperative phase. We theoretically explore the parameters of this tradeoff. We implement Oscilledger in a simulator and study its practical performance."
+  }
+  </script>
+</head>
+<body class="paper" id="top">
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap head-row">
+      <a class="brand" href="index.html#about" aria-label="Andrew Leonard home">
+        <img src="assets/images/mark.svg" alt="" width="34" height="34">
+        Andrew Leonard
+      </a>
+      <nav class="nav" id="menu" aria-label="Main navigation">
+        <a href="index.html#about">About</a>
+        <a href="index.html#research">Research</a>
+        <a href="index.html#publications" aria-current="location">Publications</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#teaching">Teaching</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="toolbar">
+        <button class="round theme" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><svg aria-hidden="true" width="20" height="20" class="icon icon-theme" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21.7 13.8A9.8 9.8 0 0 1 10.2 2.3a9.8 9.8 0 1 0 11.5 11.5Z"/></svg><svg aria-hidden="true" width="20" height="20" class="icon icon-day" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.4"/><path d="M12 1.6v2.2m0 16.4v2.2M1.6 12h2.2m16.4 0h2.2M4.5 4.5l1.7 1.7m11.6 11.6 1.7 1.7m-15 0 1.7-1.7M17.8 6.2l1.7-1.7"/></svg></button>
+        <button class="round hamburger" type="button" aria-controls="menu" aria-expanded="false" aria-label="Open navigation"><svg aria-hidden="true" width="20" height="20" class="icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h18M3 19h18"/></svg><svg aria-hidden="true" width="20" height="20" class="icon icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <article class="article">
+      <header class="paper-intro">
+        <div class="wrap paper-wrap">
+          <nav class="crumb" aria-label="Breadcrumb">
+            <a href="index.html#publications">Publications</a> <span>/</span> SSS 2026
+          </nav>
+          <h1>Oscilledger: Accelerating Bitcoin with Classic Consensus</h1>
+          <p class="authors"><strong>Andrew Leonard</strong>, Joseph Oglio, Mikhail Nesterenko, and Gokarna Sharma</p>
+          <p class="venue">28th International Symposium on Stabilization, Safety, and Security of Distributed Systems (SSS 2026)</p>
+          <div class="actions">
+            <a class="btn primary" href="files/oscilledger.pdf" target="_blank" rel="noopener" title="Read the author manuscript (PDF)"><svg aria-hidden="true" width="20" height="20" class="icon icon-resume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.5L13.5 2Z"/><path d="M13 2.5V9h6.5M8 13h8m-8 4h5.7"/></svg><span><span class="long-label">Paper </span>PDF</span></a>
+            <a class="btn secondary" href="#citation"><svg aria-hidden="true" width="20" height="20" class="icon icon-citation" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5.5h6v6c0 4-2 6.3-5.4 7.3M3.5 5.5v6h6M14.5 5.5h6v6c0 4-2 6.3-5.4 7.3M14.5 5.5v6h6"/></svg><span>Cite<span class="long-label"> paper</span></span></a>
+            <a class="plain-action" href="#abstract">Abstract</a>
+          </div>
+        </div>
+      </header>
+      <section id="protocol" class="section wrap paper-wrap">
+        <h2>How Oscilledger works</h2>
+        <p class="lead">In Bitcoin, miners compete to add each new block. What if the miners who just won could work together for the next few blocks? Oscilledger alternates between those two ways of ordering transactions.</p>
+        <div class="explainer" data-phase="comp">
+          <div class="demo-art">
+            <svg viewBox="0 0 500 293" class="phase-graph" role="img" aria-label="Twelve peers and four example miners who form a temporary committee.">
+              <path class="nets" d="M59,100L155,40M59,100L124,154M59,100L75,241M155,40L250,70M155,40L124,154M155,40L231,128M250,70L350,45M250,70L231,128M250,70L332,147M350,45L437,116M350,45L332,147M437,116L332,147M437,116L401,222M401,222L284,247M401,222L332,147M284,247L187,215M284,247L332,147M284,247L231,128M187,215L231,128M187,215L75,241M187,215L124,154M75,241L124,154M124,154L231,128M231,128L332,147"/>
+              <path class="edges" d="M155,40L124,154M124,154L284,247M284,247L437,116M437,116L155,40M124,154L437,116M155,40L284,247"/>
+              <path class="mining" d="M155,40L163,101M437,116L250,179M284,247L350,94M124,154L315,196"/>
+              <g transform="translate(59 100)" class="peer"><circle r="22" class="halo"/><circle r="11"/></g><g transform="translate(155 40)" class="peer chosen"><circle r="22" class="halo"/><circle r="11"/></g><g transform="translate(250 70)" class="peer"><circle r="22" class="halo"/><circle r="11"/></g><g transform="translate(350 45)" class="peer"><circle r="22" class="halo"/><circle r="11"/></g><g transform="translate(437 116)" class="peer chosen"><circle r="22" class="halo"/><circle r="11"/></g><g transform="translate(401 222)" class="peer"><circle r="22" class="halo"/><circle r="11"/></g><g transform="translate(284 247)" class="peer chosen"><circle r="22" class="halo"/><circle r="11"/></g><g transform="translate(187 215)" class="peer"><circle r="22" class="halo"/><circle r="11"/></g><g transform="translate(75 241)" class="peer"><circle r="22" class="halo"/><circle r="11"/></g><g transform="translate(124 154)" class="peer chosen"><circle r="22" class="halo"/><circle r="11"/></g><g transform="translate(231 128)" class="peer"><circle r="22" class="halo"/><circle r="11"/></g><g transform="translate(332 147)" class="peer"><circle r="22" class="halo"/><circle r="11"/></g>
+              <g class="ore"><g transform="translate(163 101)"><path fill="var(--azure)" d="m0-16 15 8v16l-15 8-15-8V-8Z"/><path d="m-15-8 15 8 15-8v16l-15 8-15-8Z" fill="var(--cover)"/><path d="M0 16V0l15-8V8Z" fill="var(--blue)"/></g><g transform="translate(250 179)"><path fill="var(--azure)" d="m0-16 15 8v16l-15 8-15-8V-8Z"/><path d="m-15-8 15 8 15-8v16l-15 8-15-8Z" fill="var(--cover)"/><path d="M0 16V0l15-8V8Z" fill="var(--blue)"/></g><g transform="translate(350 94)"><path fill="var(--azure)" d="m0-16 15 8v16l-15 8-15-8V-8Z"/><path d="m-15-8 15 8 15-8v16l-15 8-15-8Z" fill="var(--cover)"/><path d="M0 16V0l15-8V8Z" fill="var(--blue)"/></g><g transform="translate(315 196)"><path fill="var(--azure)" d="m0-16 15 8v16l-15 8-15-8V-8Z"/><path d="m-15-8 15 8 15-8v16l-15 8-15-8Z" fill="var(--cover)"/><path d="M0 16V0l15-8V8Z" fill="var(--blue)"/></g></g>
+            </svg>
+            <div class="key"><span>Peer</span><span>Committee member</span></div>
+          </div>
+          <div class="phases">
+            <div class="phase-switch" role="group" aria-label="Choose consensus phase">
+              <button type="button" aria-pressed="true" aria-controls="comp" data-mode="comp">Competitive</button>
+              <button type="button" aria-pressed="false" aria-controls="coop" data-mode="coop">Cooperative</button>
+            </div>
+            <div class="phase-text" aria-live="polite">
+              <div id="comp">
+                <h3>Miners compete</h3>
+                <p>Any peer can mine a proof-of-work block. The miners who produced blocks in the latest competitive run form a temporary committee.</p>
+              </div>
+              <div id="coop">
+                <h3>The committee agrees</h3>
+                <p>Committee members exchange votes using a Byzantine fault-tolerant protocol. They order a burst of transactions, then the network returns to mining.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="fine">This illustration uses twelve peers to show one cycle. The experiments used a network of 1,000 peers.</p>
+      </section>
+      <section class="wrap paper-wrap findings">
+        <h2>What we found</h2>
+        <p>We simulated 3,000 rounds per run in QUANTAS. Extending the cooperative phase increased throughput, but it also required more messages per confirmed transaction. Larger committees further increased communication costs.</p>
+        <p>Message delays reduced throughput most when the network spent more time in the cooperative phase. Our simulations measured performance without faults. The paper treats fault tolerance separately in its theoretical analysis.</p>
+      </section>
+      <section id="abstract" class="wrap paper-wrap abstract">
+        <h2>Abstract</h2>
+        <p>We present Oscilledger, a permissionless blockchain distributed ledger algorithm that oscillates between two complementary consensus phases: competitive Nakamoto consensus and cooperative Lamport-style Byzantine fault–tolerant consensus. The competitive phase of Oscilledger provides open membership and Sybil resistance and greater Byzantine tolerance by utilizing proof-of-work, while the cooperative phase assembles an ad-hoc committee and runs a PBFT-like algorithm to sequence a burst of transactions. The security of the competitive phase is traded for the speed of transaction processing of the cooperative phase. We theoretically explore the parameters of this tradeoff. We implement Oscilledger in a simulator and study its practical performance.</p>
+        <a class="plain-action" href="files/oscilledger.pdf" target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" class="icon icon-resume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.5L13.5 2Z"/><path d="M13 2.5V9h6.5M8 13h8m-8 4h5.7"/></svg>Read the author manuscript (PDF)</a>
+      </section>
+      <section id="citation" class="wrap paper-wrap citation">
+        <h2>Cite this paper</h2>
+        <pre id="cite-source">@inproceedings{leonard2026oscilledger,
+  author    = {Leonard, Andrew and Oglio, Joseph and
+               Nesterenko, Mikhail and Sharma, Gokarna},
+  title     = {{Oscilledger}: Accelerating {Bitcoin}
+               with Classic Consensus},
+  booktitle = {28th International Symposium on Stabilization,
+               Safety, and Security of Distributed Systems
+               (SSS)},
+  year      = {2026}
+}</pre>
+        <div class="actions">
+          <button class="btn primary copy" type="button" data-copy="cite-source"><svg aria-hidden="true" width="20" height="20" class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8.5" y="8.5" width="12.5" height="13" rx="2"/><path d="M5.4 15.4H5A2.5 2.5 0 0 1 2.5 13V5A2.5 2.5 0 0 1 5 2.5h8A2.5 2.5 0 0 1 15.5 5v.5"/></svg><svg aria-hidden="true" width="20" height="20" class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 13 5 5L20 6"/></svg><span>Copy BibTeX</span></button>
+        <a href="files/oscilledger.bib" class="btn secondary" download>Download .bib</a>
+        </div>
+      </section>
+    </article>
+  </main>
+  <footer class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="reach">
+        <div>
+          <h2 id="contact-title">Get in touch<span class="dot">.</span></h2>
+          <p>I’d love to hear from you about distributed systems research, collaborations or internships.</p>
+        </div>
+        <div class="direct">
+          <div class="email-row">
+            <a href="mailto:aleona19@kent.edu" id="contact-email">aleona19@kent.edu</a>
+            <button class="round copy" data-copy="contact-email" aria-label="Copy email address" title="Copy email address" type="button"><svg aria-hidden="true" width="20" height="20" class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8.5" y="8.5" width="12.5" height="13" rx="2"/><path d="M5.4 15.4H5A2.5 2.5 0 0 1 2.5 13V5A2.5 2.5 0 0 1 5 2.5h8A2.5 2.5 0 0 1 15.5 5v.5"/></svg><svg aria-hidden="true" width="20" height="20" class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 13 5 5L20 6"/></svg></button>
+          </div>
+          <div class="actions">
+            <a class="plain-action" aria-label="GitHub" href="https://github.com/andrewleo03"><svg aria-hidden="true" width="20" height="20" class="icon icon-github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.57.11.78-.25.78-.55v-2.14c-3.2.69-3.87-1.35-3.87-1.35-.53-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.09 1.77 1.19 1.77 1.19 1.03 1.76 2.69 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.04 11.04 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05a4.46 4.46 0 0 1 1.18 3.1c0 4.42-2.69 5.39-5.26 5.68.42.36.78 1.06.78 2.14l-.01 3.14c0 .3.21.67.79.55A11.5 11.5 0 0 0 12 .8Z"/></svg>GitHub</a>
+            <a class="plain-action" href="files/andrew-leonard-resume.pdf" target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" class="icon icon-resume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.5L13.5 2Z"/><path d="M13 2.5V9h6.5M8 13h8m-8 4h5.7"/></svg>Résumé (PDF)</a>
+          </div>
+        </div>
+      </div>
+      <div class="colophon">
+        <span>© <span data-year>2026</span> Andrew Leonard</span>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+  <div class="notice" role="status"></div>
+</body>
+</html>

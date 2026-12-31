@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="224" viewBox="0 0 420 224">
+<defs>
+  <linearGradient id="wash" x2=".68" y2="1"><stop stop-color="#f1ecff"/><stop offset="1" stop-color="#d6ccff"/></linearGradient>
+  <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="6.5" cy="6.5" r=".85" fill="#7062df" opacity=".26"/></pattern>
+  <linearGradient id="back" x1=".3" x2=".5" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f1ecff"/></linearGradient>
+  <linearGradient id="accent" x2=".85" y2="1"><stop stop-color="#7062df" stop-opacity=".6"/><stop offset="1" stop-color="#7062df"/></linearGradient>
+</defs>
+<rect width="420" height="224" fill="url(#wash)"/><rect width="420" height="224" fill="url(#dots)"/>
+<g shape-rendering="crispEdges">
+<path fill="#fff4cc" d="M265 34h8v-7h13v-6h27v6h14v7h7v11h6v30h-6v13h-9v6h-50v-6h-10V76h-6V45h6Z"/>
+<path transform="translate(24 31) scale(0.85)" d="M0 16h8V8h8V0h24v8h8v8h12v8H0Z" fill="white" opacity=".86"/><path transform="translate(90 66) scale(0.56)" d="M0 16h8V8h8V0h24v8h8v8h12v8H0Z" fill="white" opacity=".86"/><path transform="translate(310 52) scale(0.78)" d="M0 16h8V8h8V0h24v8h8v8h12v8H0Z" fill="white" opacity=".86"/><path transform="translate(197 31) scale(0.65)" d="M0 16h8V8h8V0h24v8h8v8h12v8H0Z" fill="white" opacity=".86"/>
+<path d="M0 224V102H31V89H49V80H69V93H86V103H109V113H169V108H194V92H212V78H235V89H259V106H290V97H306V84H325V70H345V80H360V98H387V109H407V96H420V224Z" fill="#bab1fb"/>
+<path d="M0 224V141H39V129H53V113H74V100H84V90H100V80H119V94H134V111H151V125H199V133H240V126H255V113H270V104H285V118H298V130H318V141H330V125H341V110H365V95H388V86H399V100H420V120H420V224Z" fill="#978be5"/>
+<path d="M0 224V171H37V145H67V135H105V156H153V164H220V143H246V139H288V127H309V132H344V152H382V141H406V122H420V224Z" fill="#8376d5"/>
+<path fill="#6557b3" transform="translate(27 173) scale(1.17)" d="M-3 0v-16h-18v-6h6v-6h6v-6h-6v-6h6v-6h6v-10h6v10h6v6h6v6H9v6h6v6h6v6H3V0Z"/><path fill="#6557b3" transform="translate(52 181) scale(0.78)" d="M-3 0v-16h-18v-6h6v-6h6v-6h-6v-6h6v-6h6v-10h6v10h6v6h6v6H9v6h6v6h6v6H3V0Z"/><path fill="#6557b3" transform="translate(112 185) scale(1.22)" d="M-3 0v-16h-18v-6h6v-6h6v-6h-6v-6h6v-6h6v-10h6v10h6v6h6v6H9v6h6v6h6v6H3V0Z"/><path fill="#6557b3" transform="translate(172 198) scale(0.92)" d="M-3 0v-16h-18v-6h6v-6h6v-6h-6v-6h6v-6h6v-10h6v10h6v6h6v6H9v6h6v6h6v6H3V0Z"/><path fill="#6557b3" transform="translate(307 173) scale(1.7)" d="M-3 0v-16h-18v-6h6v-6h6v-6h-6v-6h6v-6h6v-10h6v10h6v6h6v6H9v6h6v6h6v6H3V0Z"/><path fill="#6557b3" transform="translate(333 179) scale(0.93)" d="M-3 0v-16h-18v-6h6v-6h6v-6h-6v-6h6v-6h6v-10h6v10h6v6h6v6H9v6h6v6h6v6H3V0Z"/><path fill="#6557b3" transform="translate(367 181) scale(1.2)" d="M-3 0v-16h-18v-6h6v-6h6v-6h-6v-6h6v-6h6v-10h6v10h6v6h6v6H9v6h6v6h6v6H3V0Z"/><path fill="#6557b3" transform="translate(409 177) scale(1.82)" d="M-3 0v-16h-18v-6h6v-6h6v-6h-6v-6h6v-6h6v-10h6v10h6v6h6v6H9v6h6v6h6v6H3V0Z"/>
+<path d="M0 167h99v16h63v15h110v-33h75v-18h73v77H0Z" fill="#342d6d"/>
+<path d="M0 167h99v16h63v15h110v-33h75v-18h73" fill="none" stroke="#86edc4" stroke-width="6"/>
+<path d="M0 176h92v16h60v16h98m30-35h77v-17h63" fill="none" stroke="#51458c" stroke-width="6"/>
+<g fill="#ffe176" stroke="#734a75" stroke-width="3"><path transform="translate(149 119)" d="M0-10 8 0 0 10-8 0Z"/><path transform="translate(183 103.00682235133591)" d="M0-10 8 0 0 10-8 0Z"/><path transform="translate(217 119.93398629484128)" d="M0-10 8 0 0 10-8 0Z"/></g>
+</g>
+<g transform="translate(129 52) rotate(-8)" stroke-linejoin="round">
+<path d="m43 0-24 6-10 63q-3 15 11 17h132q12-2 10-17l-10-63-23-6Z" fill="#3f328a"/>
+<rect x="3" y="5" width="156" height="78" rx="14" fill="url(#back)" stroke="#4c3e92" stroke-width="2.5"/>
+<path d="M38 22h15v14h15v15H53v14H38V51H24V36h14Z" fill="#534692" stroke="#423682" stroke-width="2"/>
+<circle cx="130" cy="34" r="10" fill="#9673ff" stroke="#534292" stroke-width="2.5"/><circle cx="107" cy="54" r="10" fill="#ffad88" stroke="#534292" stroke-width="2.5"/>
+<rect x="74" y="52" rx="3" width="13" height="6" fill="#645baa"/>
+</g>
+</svg>
